@@ -178,10 +178,8 @@ export default function Home() {
       <header className="border-b border-slate-800 bg-slate-950/50 backdrop-blur-sm sticky top-0 z-50">
         <div className="container py-4">
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center">
-                <span className="text-white font-bold text-xl">A</span>
-              </div>
+            <div className="flex items-center gap-3">
+              <img src="/able-leadership-logo.png" alt="ABLE Leadership" className="h-12 w-auto" />
               <span className="text-2xl font-bold text-white">{APP_TITLE}</span>
             </div>
             <Badge className="hidden lg:flex bg-gradient-to-r from-cyan-500/10 to-blue-500/10 text-cyan-400 border-cyan-500/20">
@@ -502,9 +500,7 @@ export default function Home() {
           <div className="grid md:grid-cols-4 gap-8">
             <div className="space-y-4">
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center">
-                  <span className="text-white font-bold">A</span>
-                </div>
+                <img src="/able-leadership-logo.png" alt="ABLE Leadership" className="h-10 w-auto" />
                 <span className="text-xl font-bold text-white">AbleOps</span>
               </div>
               <p className="text-slate-400 text-sm">

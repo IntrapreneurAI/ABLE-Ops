@@ -28,3 +28,8 @@
 - [x] Add backlink to www.theaiceo.ai in footer
 - [x] Include "ABLE is powered by the AI CEO" in hero section
 - [x] Add The AI CEO attribution in footer copyright
+
+## Logo Updates
+- [x] Add ABLE LEADERSHIP logo to project assets
+- [x] Update header to use new logo
+- [x] Update footer to use new logo
