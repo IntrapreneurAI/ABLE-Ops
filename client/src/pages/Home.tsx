@@ -189,7 +189,7 @@ export default function Home() {
               <a href="#framework" className="text-slate-300 hover:text-cyan-400 transition-colors">Framework</a>
               <a href="#meta" className="text-slate-300 hover:text-cyan-400 transition-colors">META</a>
               <a href="#features" className="text-slate-300 hover:text-cyan-400 transition-colors">Features</a>
-              <a href="#use-cases" className="text-slate-300 hover:text-cyan-400 transition-colors">Use Cases</a>
+              <a href="#leadership" className="text-slate-300 hover:text-cyan-400 transition-colors">Leadership</a>
               <Button variant="default" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950">
                 Get Started
               </Button>
@@ -470,8 +470,118 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Leadership Development Section */}
+      <section id="leadership" className="py-20 bg-slate-900/50">
+        <div className="container">
+          <div className="text-center mb-16">
+            <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20 mb-4">
+              Leadership Development
+            </Badge>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              The Ready, Willing, and Able Leader
+            </h2>
+            <p className="text-xl text-slate-300 max-w-3xl mx-auto">
+              Building transformational leadership capacity through integrated development across three critical dimensions
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
+            <div>
+              <img 
+                src="/ready-willing-able-leader.png" 
+                alt="The Ready, Willing, and Able Leader Framework" 
+                className="w-full rounded-2xl border border-slate-700 bg-white/5 p-8"
+              />
+            </div>
+            <div className="space-y-6">
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-lg bg-orange-500/20 flex items-center justify-center flex-shrink-0">
+                    <span className="text-2xl">🔧</span>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-white mb-2">Leadership Capacity</h3>
+                    <p className="text-slate-300">Develop transformational, shared understanding, and transactional leadership skills to drive organizational change.</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-lg bg-blue-500/20 flex items-center justify-center flex-shrink-0">
+                    <span className="text-2xl">💪</span>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-white mb-2">Leadership Self-Efficacy</h3>
+                    <p className="text-slate-300">Build cultural adoption, confidence, and self-efficacy to lead with conviction and inspire teams.</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-lg bg-green-500/20 flex items-center justify-center flex-shrink-0">
+                    <span className="text-2xl">🎯</span>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-white mb-2">Motivation to Lead</h3>
+                    <p className="text-slate-300">Foster affective-identity, non-calculative, and social normative motivation for sustainable leadership impact.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="text-center mb-12">
+            <h3 className="text-3xl font-bold text-white mb-4">
+              Organizational Transformation Journey
+            </h3>
+            <p className="text-xl text-slate-300 max-w-3xl mx-auto">
+              Progress through four integrated stages: Alignment, Buy-In, Lifecycle, and Empowerment
+            </p>
+          </div>
+
+          <div className="max-w-5xl mx-auto">
+            <img 
+              src="/alignment-framework.png" 
+              alt="Alignment, Buy In, Lifecycle, Empowerment Framework" 
+              className="w-full rounded-2xl border border-slate-700 bg-white/5 p-8"
+            />
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+            <Card className="bg-slate-800/30 border-orange-500/30">
+              <CardHeader>
+                <CardTitle className="text-white text-lg">Alignment</CardTitle>
+                <CardDescription className="text-slate-300">
+                  Vision & Purpose → Shared Understanding → Ideation & Discovery → Ownership Mindset
+                </CardDescription>
+              </CardHeader>
+            </Card>
+            <Card className="bg-slate-800/30 border-green-500/30">
+              <CardHeader>
+                <CardTitle className="text-white text-lg">Buy In</CardTitle>
+                <CardDescription className="text-slate-300">
+                  Strategic Roadmap → Cultural Adoption → Experiment & Iterate → Learning & Growth
+                </CardDescription>
+              </CardHeader>
+            </Card>
+            <Card className="bg-slate-800/30 border-blue-500/30">
+              <CardHeader>
+                <CardTitle className="text-white text-lg">Lifecycle</CardTitle>
+                <CardDescription className="text-slate-300">
+                  Innovation Architecture → Collaborative Teams → Impact & Scaling → Test & Measure to KPIs
+                </CardDescription>
+              </CardHeader>
+            </Card>
+            <Card className="bg-slate-800/30 border-purple-500/30">
+              <CardHeader>
+                <CardTitle className="text-white text-lg">Empowerment</CardTitle>
+                <CardDescription className="text-slate-300">
+                  Sustainable transformation through continuous learning, growth, and measurable impact
+                </CardDescription>
+              </CardHeader>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
-      <section className="py-20 bg-slate-900/50">
+      <section className="py-20">
         <div className="container">
           <div className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 border border-cyan-500/20 rounded-2xl p-12 text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">

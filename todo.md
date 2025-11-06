@@ -33,3 +33,8 @@
 - [x] Add ABLE LEADERSHIP logo to project assets
 - [x] Update header to use new logo
 - [x] Update footer to use new logo
+
+## Additional Diagrams
+- [x] Add Alignment/Buy In/Lifecycle/Empowerment framework diagram
+- [x] Add Ready, Willing, and Able Leader diagram
+- [x] Create new section for leadership development framework
