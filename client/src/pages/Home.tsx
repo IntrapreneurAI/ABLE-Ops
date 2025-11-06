@@ -188,11 +188,26 @@ export default function Home() {
               Powered by The AI CEO
             </Badge>
             <nav className="hidden md:flex items-center gap-6">
-              <a href="#framework" className="text-slate-300 hover:text-cyan-400 transition-colors">Framework</a>
-              <a href="#meta" className="text-slate-300 hover:text-cyan-400 transition-colors">META</a>
-              <a href="#features" className="text-slate-300 hover:text-white transition-colors">Features</a>
-              <a href="#services" className="text-slate-300 hover:text-white transition-colors">Services</a>
-              <a href="#leadership" className="text-slate-300 hover:text-cyan-400 transition-colors">Leadership</a>
+              <a href="#framework" className="relative text-slate-300 hover:text-cyan-400 transition-all duration-300 group">
+                <span>Framework</span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-400 group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="#meta" className="relative text-slate-300 hover:text-cyan-400 transition-all duration-300 group">
+                <span>META</span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-400 group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="#features" className="relative text-slate-300 hover:text-cyan-400 transition-all duration-300 group">
+                <span>Features</span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-400 group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="#services" className="relative text-slate-300 hover:text-cyan-400 transition-all duration-300 group">
+                <span>Services</span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-400 group-hover:w-full transition-all duration-300"></span>
+              </a>
+              <a href="#leadership" className="relative text-slate-300 hover:text-cyan-400 transition-all duration-300 group">
+                <span>Leadership</span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-400 group-hover:w-full transition-all duration-300"></span>
+              </a>
               <Button variant="default" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950">
                 Get Started
               </Button>
