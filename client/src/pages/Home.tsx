@@ -1,3 +1,4 @@
+import { useAuth } from "@/_core/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -26,6 +27,10 @@ import LeadershipQuiz from "@/components/LeadershipQuiz";
 import { Link } from "wouter";
 
 export default function Home() {
+  // The userAuth hooks provides authentication state
+  // To implement login/logout functionality, simply call logout() or redirect to getLoginUrl()
+  let { user, loading, error, isAuthenticated, logout } = useAuth();
+
   const phases = [
     {
       icon: Search,
@@ -844,6 +849,84 @@ export default function Home() {
 
           <div className="max-w-3xl mx-auto">
             <LeadershipQuiz />
+          </div>
+        </div>
+      </section>
+
+      {/* Ebook Lead Magnet Section */}
+      <section id="ebook" className="py-20 bg-gradient-to-br from-purple-900/20 to-blue-900/20">
+        <div className="container">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6">
+              <Badge className="bg-gradient-to-r from-purple-500/20 to-cyan-500/20 text-purple-300 border-purple-500/30">
+                Free Download
+              </Badge>
+              <h2 className="text-4xl md:text-5xl font-bold text-white leading-tight">
+                Get The AI EDGE:{" "}
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-cyan-400">
+                  Your Free E-book
+                </span>
+              </h2>
+              <p className="text-xl text-slate-300 leading-relaxed">
+                Unlock competitive advantage through AI. Learn how to think like an AI-first executive with real-world use cases and a 5-minute implementation playbook.
+              </p>
+              <div className="space-y-3">
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="h-6 w-6 text-purple-400 mt-0.5 flex-shrink-0" />
+                  <span className="text-slate-300">How to think like an AI-first executive</span>
+                </div>
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="h-6 w-6 text-purple-400 mt-0.5 flex-shrink-0" />
+                  <span className="text-slate-300">Real-world business use cases for AI</span>
+                </div>
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="h-6 w-6 text-purple-400 mt-0.5 flex-shrink-0" />
+                  <span className="text-slate-300">5-minute AI playbook for immediate implementation</span>
+                </div>
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="h-6 w-6 text-purple-400 mt-0.5 flex-shrink-0" />
+                  <span className="text-slate-300">Insights from work with Fortune 500 leaders</span>
+                </div>
+              </div>
+              <div className="pt-4">
+                <Button size="lg" className="bg-gradient-to-r from-purple-500 to-cyan-500 hover:from-purple-600 hover:to-cyan-600 text-white font-semibold shadow-lg shadow-purple-500/20 hover:shadow-purple-500/40 transition-all" asChild>
+                  <Link href="/ebook">
+                    Download Free E-book
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </Link>
+                </Button>
+              </div>
+            </div>
+            <div className="relative">
+              <div className="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 blur-3xl rounded-full"></div>
+              <Card className="relative bg-slate-900/50 backdrop-blur-sm border-slate-700">
+                <CardHeader>
+                  <div className="text-6xl mb-4 text-center">📖</div>
+                  <CardTitle className="text-2xl text-white text-center">
+                    The AI EDGE
+                  </CardTitle>
+                  <CardDescription className="text-slate-300 text-center">
+                    By RJ Grimshaw, Founder of The AI CEO
+                  </CardDescription>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <div className="bg-slate-800/50 rounded-lg p-4">
+                    <h4 className="text-white font-semibold mb-2">What's Inside:</h4>
+                    <ul className="space-y-2 text-sm text-slate-300">
+                      <li>• AI across business functions</li>
+                      <li>• Tools used by top leaders</li>
+                      <li>• Avoid the shiny-object trap</li>
+                      <li>• Real use cases & bonus resources</li>
+                    </ul>
+                  </div>
+                  <div className="text-center pt-4">
+                    <p className="text-sm text-slate-400 italic">
+                      "AI isn't coming. It's already here. The winners are those who lead with it."
+                    </p>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
           </div>
         </div>
       </section>

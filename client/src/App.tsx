@@ -10,8 +10,11 @@ import ThankYou from "./pages/ThankYou";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
 import FAQ from "./pages/FAQ";
+import EbookDownload from "./pages/EbookDownload";
+import EbookThankYou from "./pages/EbookThankYou";
 
 function Router() {
+  // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
       <Route path={"/"} component={Home} />
@@ -20,6 +23,8 @@ function Router() {
       <Route path={"/privacy-policy"} component={PrivacyPolicy} />
       <Route path={"/terms-of-service"} component={TermsOfService} />
       <Route path={"/faq"} component={FAQ} />
+      <Route path={"/ebook"} component={EbookDownload} />
+      <Route path={"/ebook-thank-you"} component={EbookThankYou} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

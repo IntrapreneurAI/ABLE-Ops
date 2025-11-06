@@ -121,3 +121,17 @@
 - [x] Implement real-time search filtering
 - [x] Highlight matching text in results
 - [x] Show "no results" message when appropriate
+
+## Page Title Formatting Fix
+- [ ] Update page title to be more concise
+- [ ] Fix browser tab title wrapping issue
+
+## Ebook Lead Magnet
+- [x] Upgrade project to web-db-user features
+- [x] Create Supabase database table for ebook leads
+- [x] Create ebook landing page with email capture form
+- [x] Add form fields for name and email
+- [x] Implement backend API to store leads in Supabase
+- [x] Create ebook download/thank you page
+- [x] Add ebook CTA section to home page
+- [x] Style form to match website design
