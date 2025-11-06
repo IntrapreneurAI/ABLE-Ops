@@ -184,6 +184,9 @@ export default function Home() {
               </div>
               <span className="text-2xl font-bold text-white">{APP_TITLE}</span>
             </div>
+            <Badge className="hidden lg:flex bg-gradient-to-r from-cyan-500/10 to-blue-500/10 text-cyan-400 border-cyan-500/20">
+              Powered by The AI CEO
+            </Badge>
             <nav className="hidden md:flex items-center gap-6">
               <a href="#framework" className="text-slate-300 hover:text-cyan-400 transition-colors">Framework</a>
               <a href="#meta" className="text-slate-300 hover:text-cyan-400 transition-colors">META</a>
@@ -213,8 +216,8 @@ export default function Home() {
               </h1>
               <p className="text-xl text-slate-300 leading-relaxed">
                 An enterprise-ready Manus 1.5 agent powered by the ABLE Leadership framework 
-                (Analyze, Build, Leverage, Execute). Bridge the gap between understanding AI 
-                and driving transformational business results with practical, actionable intelligence.
+                (Analyze, Build, Leverage, Execute). ABLE is powered by <a href="https://www.theaiceo.ai" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 font-semibold">The AI CEO</a>, 
+                bridging the gap between understanding AI and driving transformational business results with practical, actionable intelligence.
               </p>
               <div className="grid grid-cols-2 gap-4 py-4">
                 {benefits.map((benefit) => (
@@ -536,8 +539,9 @@ export default function Home() {
               </ul>
             </div>
           </div>
-          <div className="border-t border-slate-800 mt-8 pt-8 text-center text-slate-400 text-sm">
+          <div className="border-t border-slate-800 mt-8 pt-8 text-center text-slate-400 text-sm space-y-2">
             <p>© 2025 AbleOps. AI ABLE™ Leadership Framework powered by Manus 1.5 Agent Technology.</p>
+            <p>ABLE is powered by <a href="https://www.theaiceo.ai" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 font-semibold">The AI CEO</a></p>
           </div>
         </div>
       </footer>
