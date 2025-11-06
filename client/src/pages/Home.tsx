@@ -13,7 +13,13 @@ import {
   Target,
   TrendingUp,
   Users,
-  FileText
+  FileText,
+  Lightbulb,
+  RefreshCw,
+  Shield,
+  Database,
+  GitBranch,
+  BarChart3
 } from "lucide-react";
 import { APP_TITLE } from "@/const";
 
@@ -22,77 +28,148 @@ export default function Home() {
     {
       icon: Search,
       name: "Analyze",
-      description: "Intake user problem and analyze it from business, technical, and market angles.",
-      tools: ["web_scrape", "knowledge_retrieval"],
-      outputs: ["market_summary.md", "risk_analysis.md"],
-      color: "text-cyan-400"
+      subtitle: "Anchor Phase",
+      description: "Intake and analyze problems from business, technical, and market angles. Identify the transformation beachhead and define where strategy starts.",
+      activities: [
+        "Individual innovation & AI literacy assessment",
+        "Opportunity mapping across departments",
+        "Define KPIs and leadership accountabilities",
+        "Surface systemic bottlenecks"
+      ],
+      tools: ["web_scrape", "knowledge_retrieval", "RAG systems"],
+      outputs: ["market_summary.md", "risk_analysis.md", "opportunity_reports"],
+      color: "text-cyan-400",
+      bgColor: "from-cyan-500/20 to-cyan-600/10"
     },
     {
       icon: Wrench,
       name: "Build",
-      description: "Constructs a step-by-step implementation plan using the analysis results.",
-      tools: ["code_generation", "prompt_design"],
-      outputs: ["execution_plan.yaml", "architecture_diagram.png"],
-      color: "text-blue-400"
+      subtitle: "Roll Phase",
+      description: "Deploy core systems and construct step-by-step implementation plans. Create your AI foundation with team capabilities and infrastructure.",
+      activities: [
+        "AI foundation blueprint development",
+        "Team capability assessment",
+        "Infrastructure roadmap creation",
+        "Establish workflows and governance"
+      ],
+      tools: ["code_generation", "prompt_design", "MVP frameworks"],
+      outputs: ["execution_plan.yaml", "architecture_diagram.png", "implementation_roadmap"],
+      color: "text-blue-400",
+      bgColor: "from-blue-500/20 to-blue-600/10"
     },
     {
       icon: Network,
       name: "Leverage",
-      description: "Identifies internal & external tools, APIs, people, and agents to use.",
-      tools: ["toolchain_lookup", "API_retrieval"],
-      outputs: ["leverage_stack.md"],
-      color: "text-purple-400"
+      subtitle: "Optimize Phase",
+      description: "Extract performance insights and maximize resources. Identify internal & external tools, APIs, people, and agents to amplify impact.",
+      activities: [
+        "Investment optimization strategies",
+        "Integration pathways identification",
+        "Apply AI/telemetry insights",
+        "Break silos with shared OKRs"
+      ],
+      tools: ["toolchain_lookup", "API_retrieval", "dependency_mapping"],
+      outputs: ["leverage_stack.md", "integration_strategies", "performance_reports"],
+      color: "text-purple-400",
+      bgColor: "from-purple-500/20 to-purple-600/10"
     },
     {
       icon: Rocket,
       name: "Execute",
-      description: "Runs the plan. Automates where possible, delegates when necessary.",
-      tools: ["code_execution", "deploy_web"],
-      outputs: ["progress_log.txt", "final_output_link.txt"],
-      color: "text-green-400"
+      subtitle: "Loop Phase",
+      description: "Run the plan with real-time agility. Automate where possible, delegate when necessary, and scale learnings across the enterprise.",
+      activities: [
+        "Implementation execution",
+        "Success metrics definition",
+        "Scale learnings to new units",
+        "Formalize PMO governance"
+      ],
+      tools: ["code_execution", "deploy_web", "AI_dashboards"],
+      outputs: ["progress_log.txt", "final_output_link.txt", "scaled_playbooks"],
+      color: "text-green-400",
+      bgColor: "from-green-500/20 to-green-600/10"
+    }
+  ];
+
+  const metaObjectives = [
+    {
+      icon: Database,
+      title: "Contextual Intelligence",
+      description: "Ground decisions in real-time data, industry benchmarks, and organizational history using RAG systems and cross-functional audits."
+    },
+    {
+      icon: RefreshCw,
+      title: "Systematized Problem-Solving",
+      description: "Transform ad-hoc fixes into repeatable, scalable processes with modular workflows and phase-specific templates."
+    },
+    {
+      icon: GitBranch,
+      title: "Cross-Functional Synergy",
+      description: "Break organizational silos with dependency mapping, shared OKRs, and aligned incentives across teams."
+    },
+    {
+      icon: Zap,
+      title: "Real-Time Agility",
+      description: "Replace rigid planning with adaptive execution through AI-driven dashboards and continuous feedback loops."
+    },
+    {
+      icon: TrendingUp,
+      title: "Infinite Learning",
+      description: "Turn lessons into permanent organizational knowledge with post-cycle updates and culture rituals like After-Action Reviews."
     }
   ];
 
   const features = [
     {
       icon: Brain,
-      title: "AI-Powered Analysis",
-      description: "Deep market and technical analysis using advanced AI capabilities to understand your operational challenges."
-    },
-    {
-      icon: Zap,
-      title: "Rapid Execution",
-      description: "Automated workflows that transform strategy into action, reducing time from planning to deployment."
+      title: "AI-Augmented Intelligence",
+      description: "Leverage RAG systems and AI-driven insights to pull from internal and external knowledge bases for informed decision-making."
     },
     {
       icon: Target,
-      title: "Strategic Planning",
-      description: "Comprehensive implementation plans with clear architecture and step-by-step execution paths."
+      title: "Strategic Clarity",
+      description: "Transform AI uncertainty into actionable strategy with clear linkage from vision to execution cycle in 30/90-day rhythms."
     },
     {
-      icon: TrendingUp,
-      title: "Scalable Solutions",
-      description: "Enterprise-ready frameworks that grow with your business and adapt to changing requirements."
+      icon: Shield,
+      title: "Governance at Scale",
+      description: "Embedded controls, performance KPIs, and PMO frameworks ensure safe, compliant scaling across business units."
     },
     {
       icon: Users,
       title: "Leadership Alignment",
-      description: "Bridge the gap between understanding AI capabilities and effectively using them to drive business success."
+      description: "Executive-focused framework designed to compress months of learning into immediately actionable intelligence."
     },
     {
-      icon: FileText,
-      title: "Comprehensive Documentation",
-      description: "Detailed outputs at every phase including analysis reports, plans, and execution logs."
+      icon: BarChart3,
+      title: "Performance Optimization",
+      description: "Use pilot data and telemetry insights to continuously tune systems, policies, and team design for maximum efficiency."
+    },
+    {
+      icon: Lightbulb,
+      title: "Innovation Architecture",
+      description: "Create systems where every challenge sparks innovation, every success compounds, and every team member becomes a growth architect."
     }
   ];
 
   const useCases = [
+    "AI Leadership & Implementation Strategy",
+    "Enterprise Transformation Initiatives",
     "Business Strategy Optimization",
-    "AI Implementation Planning",
     "Operational Process Automation",
     "Market Analysis & Risk Assessment",
-    "Cross-functional Project Execution",
-    "Technology Stack Evaluation"
+    "Cross-Functional Project Execution",
+    "Technology Stack Evaluation",
+    "Change Management Programs",
+    "Performance & Portfolio Management",
+    "Credit Underwriting & Asset Management"
+  ];
+
+  const benefits = [
+    { label: "Efficiency", value: "Compress months into days" },
+    { label: "Execution Rhythm", value: "30/90-day operational pulse" },
+    { label: "Modular Expansion", value: "Safe scaling across units" },
+    { label: "Self-Optimizing", value: "Each cycle improves the next" }
   ];
 
   return (
@@ -109,6 +186,7 @@ export default function Home() {
             </div>
             <nav className="hidden md:flex items-center gap-6">
               <a href="#framework" className="text-slate-300 hover:text-cyan-400 transition-colors">Framework</a>
+              <a href="#meta" className="text-slate-300 hover:text-cyan-400 transition-colors">META</a>
               <a href="#features" className="text-slate-300 hover:text-cyan-400 transition-colors">Features</a>
               <a href="#use-cases" className="text-slate-300 hover:text-cyan-400 transition-colors">Use Cases</a>
               <Button variant="default" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950">
@@ -125,18 +203,27 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20">
-                Enterprise AI Agent
+                AI ABLE™ Leadership Framework
               </Badge>
               <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight">
-                Transform Operations with{" "}
+                Transform AI Uncertainty into{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
-                  ABLE Leadership
+                  Strategic Advantage
                 </span>
               </h1>
               <p className="text-xl text-slate-300 leading-relaxed">
-                An enterprise-ready Manus 1.5 agent that applies the ABLE Leadership framework 
-                to solve operational challenges across business strategy, AI planning, and execution.
+                An enterprise-ready Manus 1.5 agent powered by the ABLE Leadership framework 
+                (Analyze, Build, Leverage, Execute). Bridge the gap between understanding AI 
+                and driving transformational business results with practical, actionable intelligence.
               </p>
+              <div className="grid grid-cols-2 gap-4 py-4">
+                {benefits.map((benefit) => (
+                  <div key={benefit.label} className="space-y-1">
+                    <div className="text-sm text-slate-400">{benefit.label}</div>
+                    <div className="text-white font-semibold">{benefit.value}</div>
+                  </div>
+                ))}
+              </div>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button size="lg" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950">
                   Explore Framework
@@ -161,7 +248,7 @@ export default function Home() {
                       </div>
                       <div className="flex-1">
                         <div className="font-semibold text-white">{phase.name}</div>
-                        <div className="text-sm text-slate-400">Phase {index + 1}</div>
+                        <div className="text-sm text-slate-400">{phase.subtitle}</div>
                       </div>
                       <CheckCircle2 className="h-5 w-5 text-cyan-400" />
                     </div>
@@ -181,28 +268,31 @@ export default function Home() {
               ABLE Framework
             </Badge>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-              Four Phases to Success
+              Four Phases to Strategic Mastery
             </h2>
             <p className="text-xl text-slate-300 max-w-3xl mx-auto">
-              A structured approach to achieving AI mastery in your operational workflows
+              A structured approach integrated with A-Roll execution rhythm (Anchor, Roll, Optimize, Loop) 
+              for scalable transformation across your enterprise
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
             {phases.map((phase, index) => (
-              <Card key={phase.name} className="bg-slate-800/50 border-slate-700 hover:border-cyan-500/50 transition-all">
+              <Card key={phase.name} className="bg-slate-800/50 border-slate-700 hover:border-cyan-500/50 transition-all overflow-hidden">
+                <div className={`h-2 bg-gradient-to-r ${phase.bgColor}`}></div>
                 <CardHeader>
                   <div className="flex items-start gap-4">
                     <div className={`w-16 h-16 rounded-xl bg-slate-900 flex items-center justify-center ${phase.color}`}>
                       <phase.icon className="h-8 w-8" />
                     </div>
                     <div className="flex-1">
-                      <div className="flex items-center gap-2 mb-2">
+                      <div className="flex items-center gap-2 mb-1">
                         <CardTitle className="text-2xl text-white">{phase.name}</CardTitle>
                         <Badge variant="outline" className="border-slate-600 text-slate-400">
                           Phase {index + 1}
                         </Badge>
                       </div>
+                      <div className="text-sm text-cyan-400 font-semibold mb-2">{phase.subtitle}</div>
                       <CardDescription className="text-slate-300 text-base">
                         {phase.description}
                       </CardDescription>
@@ -211,7 +301,18 @@ export default function Home() {
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div>
-                    <div className="text-sm font-semibold text-slate-400 mb-2">Tools</div>
+                    <div className="text-sm font-semibold text-slate-400 mb-2">Key Activities</div>
+                    <ul className="space-y-1">
+                      {phase.activities.map((activity) => (
+                        <li key={activity} className="text-sm text-slate-300 flex items-start gap-2">
+                          <CheckCircle2 className="h-4 w-4 text-cyan-400 mt-0.5 flex-shrink-0" />
+                          <span>{activity}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div>
+                    <div className="text-sm font-semibold text-slate-400 mb-2">Tools & Methods</div>
                     <div className="flex flex-wrap gap-2">
                       {phase.tools.map((tool) => (
                         <Badge key={tool} variant="secondary" className="bg-slate-900 text-slate-300 border-slate-700">
@@ -237,18 +338,70 @@ export default function Home() {
         </div>
       </section>
 
+      {/* META Framework Section */}
+      <section id="meta" className="py-20">
+        <div className="container">
+          <div className="text-center mb-16">
+            <Badge className="bg-purple-500/10 text-purple-400 border-purple-500/20 mb-4">
+              META Framework
+            </Badge>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              Self-Reinforcing Adaptive System
+            </h2>
+            <p className="text-xl text-slate-300 max-w-3xl mx-auto">
+              Transform incremental improvements into exponential growth by embedding cross-functional 
+              alignment, AI-augmented intelligence, and infinite learning loops into every phase
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {metaObjectives.map((objective) => (
+              <Card key={objective.title} className="bg-slate-800/30 border-slate-700 hover:bg-slate-800/50 transition-all">
+                <CardHeader>
+                  <div className={`w-12 h-12 rounded-lg bg-gradient-to-br from-purple-500/20 to-blue-500/20 flex items-center justify-center mb-4 text-purple-400`}>
+                    <objective.icon className="h-6 w-6" />
+                  </div>
+                  <CardTitle className="text-white">{objective.title}</CardTitle>
+                  <CardDescription className="text-slate-300">
+                    {objective.description}
+                  </CardDescription>
+                </CardHeader>
+              </Card>
+            ))}
+          </div>
+
+          <div className="mt-12 bg-gradient-to-r from-purple-500/10 to-blue-500/10 border border-purple-500/20 rounded-2xl p-8">
+            <h3 className="text-2xl font-bold text-white mb-4">Why META Framework Works</h3>
+            <div className="grid md:grid-cols-3 gap-6">
+              <div>
+                <div className="text-cyan-400 font-semibold mb-2">Holistic</div>
+                <p className="text-slate-300 text-sm">Combines strategy (Blue Ocean), operations (Kaizen), and AI (RAG) in one unified approach.</p>
+              </div>
+              <div>
+                <div className="text-cyan-400 font-semibold mb-2">Self-Optimizing</div>
+                <p className="text-slate-300 text-sm">Each cycle improves the next as RAG systems grow smarter with continuous feedback.</p>
+              </div>
+              <div>
+                <div className="text-cyan-400 font-semibold mb-2">Universal</div>
+                <p className="text-slate-300 text-sm">Applies to startups, enterprises, nonprofits, and solopreneurs across all industries.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Features Section */}
-      <section id="features" className="py-20">
+      <section id="features" className="py-20 bg-slate-900/50">
         <div className="container">
           <div className="text-center mb-16">
             <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20 mb-4">
-              Key Features
+              Enterprise Capabilities
             </Badge>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-              Enterprise-Ready Capabilities
+              Designed for Executive Impact
             </h2>
             <p className="text-xl text-slate-300 max-w-3xl mx-auto">
-              Powerful features designed to bridge the gap between AI understanding and business execution
+              Powerful features that transform how organizations understand, implement, and scale AI initiatives
             </p>
           </div>
 
@@ -271,17 +424,17 @@ export default function Home() {
       </section>
 
       {/* Use Cases Section */}
-      <section id="use-cases" className="py-20 bg-slate-900/50">
+      <section id="use-cases" className="py-20">
         <div className="container">
           <div className="text-center mb-16">
             <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20 mb-4">
-              Use Cases
+              Applications
             </Badge>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-              Solve Complex Challenges
+              Solve Complex Enterprise Challenges
             </h2>
             <p className="text-xl text-slate-300 max-w-3xl mx-auto">
-              From strategy to execution, AbleOps handles diverse operational scenarios
+              From strategy to execution, AbleOps handles diverse operational scenarios across industries
             </p>
           </div>
 
@@ -296,26 +449,44 @@ export default function Home() {
               </div>
             ))}
           </div>
+
+          <div className="mt-12 text-center">
+            <p className="text-slate-300 text-lg mb-4">
+              Organizations evolve from reactively fixing problems to proactively designing systems where:
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20 px-4 py-2">
+                Every challenge sparks innovation
+              </Badge>
+              <Badge className="bg-blue-500/10 text-blue-400 border-blue-500/20 px-4 py-2">
+                Every success compounds
+              </Badge>
+              <Badge className="bg-purple-500/10 text-purple-400 border-purple-500/20 px-4 py-2">
+                Every team member is a growth architect
+              </Badge>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* CTA Section */}
-      <section className="py-20">
+      <section className="py-20 bg-slate-900/50">
         <div className="container">
           <div className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 border border-cyan-500/20 rounded-2xl p-12 text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-              Ready to Transform Your Operations?
+              Ready to Transform AI Uncertainty into Advantage?
             </h2>
             <p className="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
-              Experience the power of ABLE Leadership framework with Manus 1.5 AI agent technology
+              Experience the power of AI ABLE™ Leadership framework with Manus 1.5 agent technology. 
+              Compress months of learning into actionable intelligence you can implement immediately.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950">
-                Start Your Journey
+                Start Your Transformation
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
               <Button size="lg" variant="outline" className="border-slate-700 text-slate-300 hover:bg-slate-800">
-                Contact Sales
+                Schedule Consultation
               </Button>
             </div>
           </div>
@@ -334,25 +505,25 @@ export default function Home() {
                 <span className="text-xl font-bold text-white">AbleOps</span>
               </div>
               <p className="text-slate-400 text-sm">
-                Enterprise-ready AI agent powered by ABLE Leadership framework
+                AI ABLE™ Leadership framework powered by Manus 1.5 agent technology
               </p>
             </div>
             <div>
-              <h3 className="font-semibold text-white mb-4">Framework</h3>
+              <h3 className="font-semibold text-white mb-4">ABLE Framework</h3>
               <ul className="space-y-2 text-slate-400 text-sm">
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">Analyze Phase</a></li>
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">Build Phase</a></li>
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">Leverage Phase</a></li>
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">Execute Phase</a></li>
+                <li><a href="#" className="hover:text-cyan-400 transition-colors">Analyze (Anchor)</a></li>
+                <li><a href="#" className="hover:text-cyan-400 transition-colors">Build (Roll)</a></li>
+                <li><a href="#" className="hover:text-cyan-400 transition-colors">Leverage (Optimize)</a></li>
+                <li><a href="#" className="hover:text-cyan-400 transition-colors">Execute (Loop)</a></li>
               </ul>
             </div>
             <div>
               <h3 className="font-semibold text-white mb-4">Resources</h3>
               <ul className="space-y-2 text-slate-400 text-sm">
                 <li><a href="#" className="hover:text-cyan-400 transition-colors">Documentation</a></li>
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">API Reference</a></li>
+                <li><a href="#" className="hover:text-cyan-400 transition-colors">META Framework</a></li>
                 <li><a href="#" className="hover:text-cyan-400 transition-colors">Case Studies</a></li>
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">Best Practices</a></li>
+                <li><a href="#" className="hover:text-cyan-400 transition-colors">Implementation Guide</a></li>
               </ul>
             </div>
             <div>
@@ -366,7 +537,7 @@ export default function Home() {
             </div>
           </div>
           <div className="border-t border-slate-800 mt-8 pt-8 text-center text-slate-400 text-sm">
-            <p>© 2025 AbleOps. Powered by Manus 1.5 AI Agent Technology.</p>
+            <p>© 2025 AbleOps. AI ABLE™ Leadership Framework powered by Manus 1.5 Agent Technology.</p>
           </div>
         </div>
       </footer>
