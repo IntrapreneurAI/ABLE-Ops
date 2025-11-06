@@ -189,7 +189,8 @@ export default function Home() {
             <nav className="hidden md:flex items-center gap-6">
               <a href="#framework" className="text-slate-300 hover:text-cyan-400 transition-colors">Framework</a>
               <a href="#meta" className="text-slate-300 hover:text-cyan-400 transition-colors">META</a>
-              <a href="#features" className="text-slate-300 hover:text-cyan-400 transition-colors">Features</a>
+              <a href="#features" className="text-slate-300 hover:text-white transition-colors">Features</a>
+              <a href="#services" className="text-slate-300 hover:text-white transition-colors">Services</a>
               <a href="#leadership" className="text-slate-300 hover:text-cyan-400 transition-colors">Leadership</a>
               <Button variant="default" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950">
                 Get Started
@@ -425,8 +426,228 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Services Section */}
+      <section id="services" className="py-20">
+        <div className="container">
+          <div className="text-center mb-16">
+            <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20 mb-4">
+              Fractional AI Officer Services
+            </Badge>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              Executive AI Leadership Without the Full-Time Cost
+            </h2>
+            <p className="text-xl text-slate-300 max-w-3xl mx-auto">
+              Get trusted AI leadership, strategy, and execution without the overhead. Choose the service level that fits your organization's AI adoption needs.
+            </p>
+          </div>
+
+          {/* Pain Points */}
+          <div className="grid md:grid-cols-3 gap-6 mb-16">
+            <Card className="bg-slate-800/30 border-red-500/30">
+              <CardHeader>
+                <CardTitle className="text-white flex items-center gap-2">
+                  <span className="text-2xl">⚠️</span>
+                  Executive Overwhelm
+                </CardTitle>
+                <CardDescription className="text-slate-300">
+                  Most executives are overwhelmed by AI and don't know where to start.
+                </CardDescription>
+              </CardHeader>
+            </Card>
+            <Card className="bg-slate-800/30 border-orange-500/30">
+              <CardHeader>
+                <CardTitle className="text-white flex items-center gap-2">
+                  <span className="text-2xl">🕳️</span>
+                  Strategic Gaps
+                </CardTitle>
+                <CardDescription className="text-slate-300">
+                  Companies invest in AI tools but lack a clear strategy and roadmap.
+                </CardDescription>
+              </CardHeader>
+            </Card>
+            <Card className="bg-slate-800/30 border-yellow-500/30">
+              <CardHeader>
+                <CardTitle className="text-white flex items-center gap-2">
+                  <span className="text-2xl">❌</span>
+                  Failed Implementation
+                </CardTitle>
+                <CardDescription className="text-slate-300">
+                  AI adoption fails without leadership alignment and execution.
+                </CardDescription>
+              </CardHeader>
+            </Card>
+          </div>
+
+          {/* Service Tiers */}
+          <div className="grid md:grid-cols-3 gap-8 mb-16">
+            <Card className="bg-slate-800/50 border-slate-700 hover:border-cyan-500/50 transition-all">
+              <CardHeader>
+                <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20 w-fit mb-2">
+                  Foundation
+                </Badge>
+                <CardTitle className="text-white text-2xl">AI Advisor</CardTitle>
+                <div className="text-3xl font-bold text-cyan-400 mt-2">$2K<span className="text-lg text-slate-400">/month</span></div>
+                <CardDescription className="text-slate-300 mt-2">
+                  Perfect for any size company to get started with AI
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-3">
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-cyan-400 mt-0.5 flex-shrink-0" />
+                    <span>Three monthly strategy sessions (60 mins each)</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-cyan-400 mt-0.5 flex-shrink-0" />
+                    <span>Prompting Guide & Tool selection guidance</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-cyan-400 mt-0.5 flex-shrink-0" />
+                    <span>Future Implementation roadmap</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-cyan-400 mt-0.5 flex-shrink-0" />
+                    <span>Email support</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-slate-800/50 border-blue-500/50 hover:border-blue-400 transition-all relative">
+              <div className="absolute -top-3 left-1/2 -translate-x-1/2">
+                <Badge className="bg-blue-500 text-white">Most Popular</Badge>
+              </div>
+              <CardHeader>
+                <Badge className="bg-blue-500/10 text-blue-400 border-blue-500/20 w-fit mb-2">
+                  Growth
+                </Badge>
+                <CardTitle className="text-white text-2xl">AI Leadership Partner</CardTitle>
+                <div className="text-3xl font-bold text-blue-400 mt-2">$3K<span className="text-lg text-slate-400">/month</span></div>
+                <CardDescription className="text-slate-300 mt-2">
+                  For companies actively integrating AI
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-3">
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-blue-400 mt-0.5 flex-shrink-0" />
+                    <span>Weekly strategy sessions</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-blue-400 mt-0.5 flex-shrink-0" />
+                    <span>Staff training materials</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-blue-400 mt-0.5 flex-shrink-0" />
+                    <span>Priority support</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-blue-400 mt-0.5 flex-shrink-0" />
+                    <span>Quarterly reviews</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-slate-800/50 border-slate-700 hover:border-purple-500/50 transition-all">
+              <CardHeader>
+                <Badge className="bg-purple-500/10 text-purple-400 border-purple-500/20 w-fit mb-2">
+                  Enterprise
+                </Badge>
+                <CardTitle className="text-white text-2xl">AI Fractional Officer</CardTitle>
+                <div className="text-3xl font-bold text-purple-400 mt-2">$7K+<span className="text-lg text-slate-400">/month</span></div>
+                <CardDescription className="text-slate-300 mt-2">
+                  For larger companies scaling AI org-wide
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-3">
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-purple-400 mt-0.5 flex-shrink-0" />
+                    <span>Weekly executive meetings</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-purple-400 mt-0.5 flex-shrink-0" />
+                    <span>Full AI strategy development</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-purple-400 mt-0.5 flex-shrink-0" />
+                    <span>Custom implementation plans</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-purple-400 mt-0.5 flex-shrink-0" />
+                    <span>Team training workshops</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-purple-400 mt-0.5 flex-shrink-0" />
+                    <span>ROI tracking & reporting</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-slate-300">
+                    <CheckCircle2 className="h-5 w-5 text-purple-400 mt-0.5 flex-shrink-0" />
+                    <span>24/7 priority access</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
+
+          <div className="text-center mb-16">
+            <p className="text-slate-300 text-lg">
+              All tiers include access to <span className="text-cyan-400 font-semibold">The AI CEO Playbook</span> with implementation templates and best practices.
+            </p>
+          </div>
+
+          {/* Core Deliverables */}
+          <div className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 border border-cyan-500/20 rounded-2xl p-8 mb-16">
+            <h3 className="text-2xl font-bold text-white mb-6 text-center">Core Deliverables</h3>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="text-center">
+                <div className="w-16 h-16 rounded-full bg-cyan-500/20 flex items-center justify-center mx-auto mb-4">
+                  <span className="text-3xl">📊</span>
+                </div>
+                <h4 className="text-white font-semibold mb-2">AI CEO Strategy Calls</h4>
+                <p className="text-slate-300 text-sm">Executive-level AI coaching & strategy development</p>
+              </div>
+              <div className="text-center">
+                <div className="w-16 h-16 rounded-full bg-blue-500/20 flex items-center justify-center mx-auto mb-4">
+                  <span className="text-3xl">✅</span>
+                </div>
+                <h4 className="text-white font-semibold mb-2">AI Decision Reviews</h4>
+                <p className="text-slate-300 text-sm">Live feedback on AI projects & vendor decisions</p>
+              </div>
+              <div className="text-center">
+                <div className="w-16 h-16 rounded-full bg-purple-500/20 flex items-center justify-center mx-auto mb-4">
+                  <span className="text-3xl">🎯</span>
+                </div>
+                <h4 className="text-white font-semibold mb-2">Private AI Training</h4>
+                <p className="text-slate-300 text-sm">Quarterly AI workshops to align leadership</p>
+              </div>
+              <div className="text-center">
+                <div className="w-16 h-16 rounded-full bg-green-500/20 flex items-center justify-center mx-auto mb-4">
+                  <span className="text-3xl">📈</span>
+                </div>
+                <h4 className="text-white font-semibold mb-2">AI Intelligence</h4>
+                <p className="text-slate-300 text-sm">Exclusive AI trend reports customized for your industry</p>
+              </div>
+            </div>
+          </div>
+
+          {/* CTA */}
+          <div className="text-center">
+            <h3 className="text-2xl font-bold text-white mb-4">Ready to Move Fast & Smart with AI Leadership?</h3>
+            <p className="text-slate-300 mb-6">You don't need to build an AI team from scratch. Let us help you move fast & smart.</p>
+            <Button size="lg" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950" asChild>
+              <a href="https://calendly.com/rjgrimshaw/30-minute-call" target="_blank" rel="noopener noreferrer">
+                Book a Call Today
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
       {/* Use Cases Section */}
-      <section id="use-cases" className="py-20">
+      <section id="use-cases" className="py-20 bg-slate-900/50">
         <div className="container">
           <div className="text-center mb-16">
             <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20 mb-4">
