@@ -208,8 +208,10 @@ export default function Home() {
                 <span>Leadership</span>
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-400 group-hover:w-full transition-all duration-300"></span>
               </a>
-              <Button variant="default" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950">
-                Get Started
+              <Button variant="default" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950 font-semibold shadow-lg shadow-cyan-500/20 hover:shadow-cyan-500/40 transition-all" asChild>
+                <a href="https://calendly.com/rjgrimshaw/30-minute-call" target="_blank" rel="noopener noreferrer">
+                  Book Free Consultation
+                </a>
               </Button>
             </nav>
           </div>
