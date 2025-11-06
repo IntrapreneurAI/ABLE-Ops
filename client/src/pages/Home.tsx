@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { APP_TITLE } from "@/const";
 import LeadershipQuiz from "@/components/LeadershipQuiz";
+import { Link } from "wouter";
 
 export default function Home() {
   const phases = [
@@ -636,12 +637,19 @@ export default function Home() {
           <div className="text-center">
             <h3 className="text-2xl font-bold text-white mb-4">Ready to Move Fast & Smart with AI Leadership?</h3>
             <p className="text-slate-300 mb-6">You don't need to build an AI team from scratch. Let us help you move fast & smart.</p>
-            <Button size="lg" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950" asChild>
-              <a href="https://calendly.com/rjgrimshaw/30-minute-call" target="_blank" rel="noopener noreferrer">
-                Book a Call Today
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </a>
-            </Button>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button size="lg" className="bg-cyan-500 hover:bg-cyan-600 text-slate-950" asChild>
+                <a href="https://calendly.com/rjgrimshaw/30-minute-call" target="_blank" rel="noopener noreferrer">
+                  Book a Call Today
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+              </Button>
+              <Link href="/case-study">
+                <Button size="lg" variant="outline" className="border-slate-700 text-slate-300 hover:bg-slate-800">
+                  View Success Story
+                </Button>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
