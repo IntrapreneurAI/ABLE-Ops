@@ -38,3 +38,13 @@
 - [x] Add Alignment/Buy In/Lifecycle/Empowerment framework diagram
 - [x] Add Ready, Willing, and Able Leader diagram
 - [x] Create new section for leadership development framework
+
+## Interactive Leadership Quiz
+- [x] Create LeadershipQuiz component with state management
+- [x] Design quiz questions for Ready (Leadership Capacity)
+- [x] Design quiz questions for Willing (Leadership Self-Efficacy)
+- [x] Design quiz questions for Able (Motivation to Lead)
+- [x] Implement scoring system and results calculation
+- [x] Create results visualization with radar chart or progress bars
+- [x] Add quiz section to home page
+- [x] Style quiz with interactive UI elements

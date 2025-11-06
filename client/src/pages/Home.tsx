@@ -22,6 +22,7 @@ import {
   BarChart3
 } from "lucide-react";
 import { APP_TITLE } from "@/const";
+import LeadershipQuiz from "@/components/LeadershipQuiz";
 
 export default function Home() {
   const phases = [
@@ -576,6 +577,27 @@ export default function Home() {
                 </CardDescription>
               </CardHeader>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Leadership Quiz Section */}
+      <section className="py-20 bg-slate-900/50">
+        <div className="container">
+          <div className="text-center mb-16">
+            <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20 mb-4">
+              Self-Assessment
+            </Badge>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              Discover Your Leadership Readiness
+            </h2>
+            <p className="text-xl text-slate-300 max-w-3xl mx-auto">
+              Take our interactive assessment to evaluate your leadership capacity, self-efficacy, and motivation based on the Ready, Willing, and Able model
+            </p>
+          </div>
+
+          <div className="max-w-3xl mx-auto">
+            <LeadershipQuiz />
           </div>
         </div>
       </section>
