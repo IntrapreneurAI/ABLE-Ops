@@ -233,7 +233,7 @@ export default function Home() {
                 </span>
               </h1>
               <p className="text-xl text-slate-300 leading-relaxed">
-                An enterprise-ready Manus 1.5 agent powered by the ABLE Leadership framework 
+                An enterprise-ready AI agent powered by the ABLE Leadership framework 
                 (Analyze, Build, Leverage, Execute). ABLE is powered by <a href="https://www.theaiceo.ai" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 font-semibold">The AI CEO</a>, 
                 bridging the gap between understanding AI and driving transformational business results with practical, actionable intelligence.
               </p>
@@ -856,7 +856,7 @@ export default function Home() {
               Ready to Transform AI Uncertainty into Advantage?
             </h2>
             <p className="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
-              Experience the power of AI ABLE™ Leadership framework with Manus 1.5 agent technology. 
+              Experience the power of AI ABLE™ Leadership framework with advanced AI agent technology. 
               Compress months of learning into actionable intelligence you can implement immediately.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -882,7 +882,7 @@ export default function Home() {
                 <span className="text-xl font-bold text-white">AbleOps</span>
               </div>
               <p className="text-slate-400 text-sm">
-                AI ABLE™ Leadership framework powered by Manus 1.5 agent technology
+                AI ABLE™ Leadership framework powered by advanced AI technology
               </p>
             </div>
             <div>
@@ -913,9 +913,24 @@ export default function Home() {
               </ul>
             </div>
           </div>
-          <div className="border-t border-slate-800 mt-8 pt-8 text-center text-slate-400 text-sm space-y-2">
-            <p>© 2025 AbleOps. AI ABLE™ Leadership Framework powered by Manus 1.5 Agent Technology.</p>
-            <p>ABLE is powered by <a href="https://www.theaiceo.ai" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 font-semibold">The AI CEO</a></p>
+          <div className="border-t border-slate-800 mt-8 pt-8">
+            <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+              <div className="flex items-center gap-4">
+                <img src="/veteran-owned-badge.jpg" alt="Veteran Owned Business" className="h-16 w-16 rounded-full" />
+                <div className="text-left">
+                  <p className="text-white font-semibold">Veteran Owned Business</p>
+                  <p className="text-slate-400 text-sm">Proudly serving America</p>
+                </div>
+              </div>
+              <div className="flex gap-6 text-sm">
+                <Link href="/privacy-policy" className="text-slate-400 hover:text-cyan-400 transition-colors">Privacy Policy</Link>
+                <Link href="/terms-of-service" className="text-slate-400 hover:text-cyan-400 transition-colors">Terms of Service</Link>
+              </div>
+            </div>
+            <div className="text-center text-slate-400 text-sm space-y-2 mt-6">
+              <p>© 2025 AbleOps. AI ABLE™ Leadership Framework.</p>
+              <p>ABLE is powered by <a href="https://www.theaiceo.ai" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 font-semibold">The AI CEO</a></p>
+            </div>
           </div>
         </div>
       </footer>

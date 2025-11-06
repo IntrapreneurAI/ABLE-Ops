@@ -415,6 +415,19 @@ export default function CaseStudy() {
       {/* Footer */}
       <footer className="border-t border-slate-800 py-12 mt-20">
         <div className="container">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6 mb-6">
+            <div className="flex items-center gap-4">
+              <img src="/veteran-owned-badge.jpg" alt="Veteran Owned Business" className="h-16 w-16 rounded-full" />
+              <div className="text-left">
+                <p className="text-white font-semibold">Veteran Owned Business</p>
+                <p className="text-slate-400 text-sm">Proudly serving America</p>
+              </div>
+            </div>
+            <div className="flex gap-6 text-sm">
+              <Link href="/privacy-policy" className="text-slate-400 hover:text-cyan-400 transition-colors">Privacy Policy</Link>
+              <Link href="/terms-of-service" className="text-slate-400 hover:text-cyan-400 transition-colors">Terms of Service</Link>
+            </div>
+          </div>
           <div className="text-center text-slate-400">
             <p>© 2024 AbleOps. Powered by <a href="https://www.theaiceo.ai" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300">The AI CEO</a></p>
           </div>

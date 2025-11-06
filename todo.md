@@ -91,3 +91,17 @@
 - [x] Include links to relevant resources
 - [x] Add route for thank you page
 - [ ] Configure Calendly redirect (note: requires Calendly settings)
+
+## Legal & Compliance
+- [x] Create Privacy Policy page
+- [x] Create Terms of Service page
+- [x] Add footer links to legal pages
+- [x] Add Veteran Owned badge to footer
+- [x] Search for or create Veteran Owned logo/badge
+- [x] Update all page footers with legal links
+
+## Remove Manus Branding
+- [x] Search for all Manus references across the website
+- [x] Remove or replace Manus mentions in content
+- [x] Update hero section description
+- [x] Check all pages for Manus references
