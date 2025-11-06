@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowLeft, ChevronDown } from "lucide-react";
+import { ArrowLeft, ChevronDown, Search } from "lucide-react";
 import { Link } from "wouter";
 import { useState } from "react";
 
@@ -13,6 +13,7 @@ interface FAQItem {
 
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [searchQuery, setSearchQuery] = useState("");
 
   const faqs: FAQItem[] = [
     {
@@ -127,7 +128,15 @@ export default function FAQ() {
     }
   ];
 
-  const categories = Array.from(new Set(faqs.map(faq => faq.category)));
+  // Filter FAQs based on search query
+  const filteredFaqs = searchQuery.trim()
+    ? faqs.filter(faq => 
+        faq.question.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        faq.answer.toLowerCase().includes(searchQuery.toLowerCase())
+      )
+    : faqs;
+
+  const categories = Array.from(new Set(filteredFaqs.map(faq => faq.category)));
 
   const toggleFAQ = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -156,7 +165,7 @@ export default function FAQ() {
       <main className="py-20">
         <div className="container max-w-4xl">
           {/* Hero Section */}
-          <div className="text-center mb-16">
+          <div className="text-center mb-12">
             <Badge className="bg-cyan-500/10 text-cyan-400 border-cyan-500/20 mb-4">
               Frequently Asked Questions
             </Badge>
@@ -166,6 +175,20 @@ export default function FAQ() {
             <p className="text-xl text-slate-300 max-w-2xl mx-auto">
               Get answers to common questions about Fractional AI Officer services, the ABLE framework, pricing, and implementation.
             </p>
+          </div>
+
+          {/* Search Bar */}
+          <div className="mb-8">
+            <div className="relative max-w-2xl mx-auto">
+              <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 h-5 w-5 text-slate-400" />
+              <input
+                type="text"
+                placeholder="Search frequently asked questions..."
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                className="w-full pl-12 pr-4 py-4 bg-slate-800/50 border border-slate-700 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent"
+              />
+            </div>
           </div>
 
           {/* Quick Links */}
@@ -191,12 +214,29 @@ export default function FAQ() {
             </CardContent>
           </Card>
 
+          {/* No Results Message */}
+          {searchQuery.trim() && filteredFaqs.length === 0 && (
+            <Card className="bg-slate-800/30 border-slate-700 mb-12">
+              <CardContent className="pt-8 pb-8 text-center">
+                <p className="text-slate-400 text-lg">No questions found matching "{searchQuery}"</p>
+                <p className="text-slate-500 mt-2">Try different keywords or browse all questions below</p>
+                <Button
+                  variant="outline"
+                  className="mt-4 border-slate-700 text-slate-300 hover:bg-slate-800"
+                  onClick={() => setSearchQuery("")}
+                >
+                  Clear Search
+                </Button>
+              </CardContent>
+            </Card>
+          )}
+
           {/* FAQ Sections */}
           {categories.map((category, catIndex) => (
             <div key={catIndex} id={`category-${catIndex}`} className="mb-12">
               <h2 className="text-3xl font-bold text-white mb-6">{category}</h2>
               <div className="space-y-4">
-                {faqs
+                {filteredFaqs
                   .filter(faq => faq.category === category)
                   .map((faq, faqIndex) => {
                     const globalIndex = faqs.findIndex(f => f === faq);
