@@ -896,13 +896,13 @@ export default function Home() {
             </div>
             <div>
               <h3 className="font-semibold text-white mb-4">Resources</h3>
-              <ul className="space-y-2 text-slate-400 text-sm">
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">Documentation</a></li>
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">META Framework</a></li>
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">Case Studies</a></li>
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">Implementation Guide</a></li>
-              </ul>
-            </div>
+              <ul className="space-y-2 text-slate-400">
+                <li><a href="#framework" className="hover:text-cyan-400 transition-colors">ABLE Framework</a></li>
+                <li><a href="#features" className="hover:text-cyan-400 transition-colors">Features</a></li>
+                <li><a href="#services" className="hover:text-cyan-400 transition-colors">Services</a></li>
+                <li><a href="#use-cases" className="hover:text-cyan-400 transition-colors">Use Cases</a></li>
+                <li><Link href="/faq" className="hover:text-cyan-400 transition-colors">FAQ</Link></li>
+              </ul>            </div>
             <div>
               <h3 className="font-semibold text-white mb-4">Company</h3>
               <ul className="space-y-2 text-slate-400 text-sm">

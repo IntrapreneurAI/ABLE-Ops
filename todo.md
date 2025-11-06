@@ -105,3 +105,13 @@
 - [x] Remove or replace Manus mentions in content
 - [x] Update hero section description
 - [x] Check all pages for Manus references
+
+## FAQ Page
+- [x] Create FAQ page component
+- [x] Add questions about Fractional AI Officer services
+- [x] Add questions about ABLE framework
+- [x] Add questions about pricing and contracts
+- [x] Add questions about implementation timeline
+- [x] Add questions about results and ROI
+- [x] Add route for FAQ page
+- [x] Add FAQ link to navigation/footer
