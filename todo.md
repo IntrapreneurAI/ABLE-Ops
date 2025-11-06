@@ -66,3 +66,9 @@
 - [x] Create visual elements (before/after, metrics charts)
 - [x] Add route for case study page
 - [x] Link to case study from services section
+
+## Logo Update
+- [x] Replace existing logo with new transparent version
+- [x] Update header logo reference
+- [x] Update footer logo reference
+- [x] Update case study page logo reference
