@@ -155,7 +155,7 @@ export default function FAQ() {
               </Button>
             </Link>
             <div className="flex items-center gap-3">
-              <img src="/able-leadership-logo.png" alt="ABLE Leadership" className="h-8" />
+              <span className="text-xl font-bold text-white">AbleOps</span>
               <span className="text-xl font-bold text-white hidden sm:inline">AbleOps</span>
             </div>
           </div>

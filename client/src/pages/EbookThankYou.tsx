@@ -15,7 +15,7 @@ export default function EbookThankYou() {
         <div className="container py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <img src="/able-leadership-logo.png" alt="ABLE Leadership" className="h-12 w-auto" />
+              
               <span className="text-2xl font-bold text-white">AbleOps</span>
             </div>
             <Badge className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 text-cyan-400 border-cyan-500/20">

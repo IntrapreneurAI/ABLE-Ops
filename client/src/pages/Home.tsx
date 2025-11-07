@@ -186,7 +186,6 @@ export default function Home() {
         <div className="container py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <img src="/able-leadership-logo.png" alt="ABLE Leadership" className="h-12 w-auto" />
               <span className="text-2xl font-bold text-white">{APP_TITLE}</span>
             </div>
             <Badge className="hidden lg:flex bg-gradient-to-r from-cyan-500/10 to-blue-500/10 text-cyan-400 border-cyan-500/20">
@@ -961,7 +960,6 @@ export default function Home() {
           <div className="grid md:grid-cols-4 gap-8">
             <div className="space-y-4">
               <div className="flex items-center gap-2">
-                <img src="/able-leadership-logo.png" alt="ABLE Leadership" className="h-10 w-auto" />
                 <span className="text-xl font-bold text-white">AbleOps</span>
               </div>
               <p className="text-slate-400 text-sm">

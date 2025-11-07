@@ -67,7 +67,7 @@ export default function CaseStudy() {
                 Back to Home
               </Button>
             </Link>
-            <img src="/able-leadership-logo.png" alt="ABLE Leadership" className="h-8" />
+            <span className="text-xl font-bold text-white">AbleOps</span>
           </div>
         </div>
       </header>

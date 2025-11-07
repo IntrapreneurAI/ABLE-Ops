@@ -135,3 +135,9 @@
 - [x] Create ebook download/thank you page
 - [x] Add ebook CTA section to home page
 - [x] Style form to match website design
+
+## Logo Removal
+- [x] Remove ABLE Leadership logo from header
+- [x] Remove logo from footer
+- [x] Remove logo from all pages
+- [x] Update header to text-only branding
